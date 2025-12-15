@@ -1,0 +1,41 @@
+<html>
+
+<head>
+	<title>Square Finder App</title>	
+
+	<link rel="stylesheet" href="css/style.css"/>
+	<link rel="icon" href="img/calci.ico"/>
+
+<head/>
+
+<body>
+	<div class="nav">
+		<a href="index.html"> Home </a>
+		<a href="about.html"> About Us </a>
+	</div>
+<br/><br/>
+
+	<h1>Your Result<h1/>
+<br/>
+	<h3 id="msg"></h3>
+
+	<script>
+		let msg = document.getElementById("msg");
+		
+		let res = localStorage.getItem("res")
+
+		if (res === null) 
+		{
+			alert("Acting Smart...Go to Home page!!");
+			windows.location.href = "index.html";
+		}
+		else 
+		{
+			msg.innerHTML = res;
+		}
+	</script>
+</body>
+
+
+
+</html>
